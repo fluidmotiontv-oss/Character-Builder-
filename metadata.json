@@ -1,0 +1,6 @@
+{
+  "name": "Dragon 9 Animation Guide",
+  "description": "An end-to-end guide for creating cartoons with Seedance 2.5 and Dragon 9 characters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
